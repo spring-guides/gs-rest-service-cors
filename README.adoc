@@ -114,7 +114,7 @@ testImplementation 'org.apache.httpcomponents.client5:httpclient5'
 [source,kotlin,indent=0,subs="verbatim,quotes",role="secondary"]
 .Kotlin (build.gradle.kts)
 ----
-testImplementation("org.apache.httpcomponents.client5:httpclient5')
+testImplementation("org.apache.httpcomponents.client5:httpclient5")
 ----
 ====
 
